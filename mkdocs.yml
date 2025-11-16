@@ -1,0 +1,45 @@
+site_name: TriHub - 周遊タクシー
+site_url: https://trink.com/
+site_author: machistrategist
+repo_url: [GitHubリポジトリURL] 
+edit_uri: "" 
+
+# テーマ設定
+theme:
+  name: TriHub
+  language: ja
+  features:
+    - navigation.tabs
+    - content.code.annotate
+  palette:
+    - scheme: default
+      primary: blue
+      accent: deep orange
+
+# --- ここに plugins セクションを追加します ---
+plugins:
+  - i18n:
+      default_language: ja
+      languages:
+        # 言語設定
+        ja:
+          name: 日本語 (Japanese)
+          build: true
+        en:
+          name: English
+          build: true
+          nav_translations:
+            'Home': 'Home'
+            # ... (他の翻訳)
+  
+  - search:
+      lang: 
+        - ja
+        - en
+
+# ナビゲーションの設定
+nav:
+  - Home: index.md
+  - サービス概要: service.md
+  - 私たちについて: about.md
+  - お問い合わせ: contact.md
